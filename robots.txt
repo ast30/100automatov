@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ast30.github.io/100automatov/sitemap.xml
